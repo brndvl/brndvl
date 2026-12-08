@@ -21,12 +21,12 @@
 ### 🔥 My stats:
 
 <p align="left">
-  <img src="https://streak-stats.demolab.com?user=brndvl&theme=transparent&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" width="55%"/>
+  <img src="https://streak-stats.demolab.com?user=brndvl&theme=transparent&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FFtext_color=000000" width="55%"/>
 </p>
 
-<p align="left">
+<!-- <p align="left">
   <img height="160" src="https://github-readmeapp.vercel.app/api/top-langs/?username=brndvl&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=000000"/>
-</p>
+</p> -->
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
