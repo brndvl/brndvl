@@ -21,16 +21,12 @@
 ### 🔥 My stats:
 
 <p align="left">
-  <!-- <img height="160" src="https://github-readmeapp.vercel.app/api?username=brndvl&show_icons=true&theme=transparent&hide_border=true&title_color=58A6FF&text_color=c9d1d9&icon_color=58A6FF"/> -->
-  <img height="160" src="https://github-readmeapp.vercel.app/api/top-langs/?username=brndvl&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=c9d1d9"/>
+  <img height="160" src="https://github-readmeapp.vercel.app/api/top-langs/?username=brndvl&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=000000"/>
 </p>
-
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
 </div>
-###
-
 
 
 
