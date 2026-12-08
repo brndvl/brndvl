@@ -3,9 +3,9 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=1E90FF&size=35&center=true&vCenter=true&width=1000&lines=HELLO,+My+name+is+Bruno;I'm+from+Brazil;Data+Scientist;Be+Welcome!+:%29)](https://git.io/typing-svg)
  ### 👨🏻‍💻 About Me:
  
-  ####🔭 I'm working as...
-  ####📚 I'm currently learning...
-  ####⚡️ In my free time I...
+  - 🔭 I'm working as...
+  - 📚 I'm currently learning...
+  - ⚡️ In my free time I...
    
  ### 🛠️ I code with: 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)&nbsp; ![SQL](https://img.shields.io/badge/-SQL-0D1117?style=for-the-badge&logo=sql&labelColor=0D1117)&nbsp;
@@ -21,15 +21,14 @@
 ### 🔥 My stats:
 
 <p align="left">
+  <img src="https://streak-stats.demolab.com?user=brndvl&theme=transparent&hide_border=true&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" width="55%"/>
+</p>
+
+<p align="left">
   <img height="160" src="https://github-readmeapp.vercel.app/api/top-langs/?username=brndvl&layout=compact&theme=transparent&hide_border=true&title_color=58A6FF&text_color=000000"/>
 </p>
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%"/>
 </div>
-
-
-
-
-
 
